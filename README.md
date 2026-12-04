@@ -31,7 +31,3 @@ python3 tools/tex2cho.py bundel/songs bundel/chordpro
 ```
 
 Bandurria tab numbers become ChordPro annotations (`[*50 52]`), fingering hints become `{define}` lines, and the Dutch translations are kept as a `Vertaling (NL)` section.
-
-## When to heat (side tool)
-
-`heating/index.html` is a stand-alone page that tells you, hour by hour, when to heat the house harder and when to hold off, based on Dutch day-ahead electricity prices (EnergyZero), a wind/sun forecast (Open-Meteo) and, optionally, live CO₂ data from Electricity Maps (paste your own free API key in the page). Open the file in a browser, or at `/heating/` on GitHub Pages.
