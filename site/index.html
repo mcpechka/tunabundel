@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cancionero – Tuna Ciudad de Luz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Cancionero</h1>
+    <p class="sub">Tuna Ciudad de Luz · alleen voor leden</p>
+  </header>
+
+  <main>
+    <p id="message" role="status" hidden></p>
+
+    <!-- Logged out -->
+    <section id="auth-view" hidden>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" data-tab="login" aria-selected="true">Inloggen</button>
+        <button type="button" role="tab" data-tab="signup" aria-selected="false">Registreren</button>
+      </div>
+
+      <form id="login-form" data-panel="login">
+        <label>E-mail <input type="email" name="email" autocomplete="email" required></label>
+        <label>Wachtwoord <input type="password" name="password" autocomplete="current-password" required></label>
+        <button type="submit">Inloggen</button>
+        <button type="button" id="forgot" class="link">Wachtwoord vergeten?</button>
+      </form>
+
+      <form id="signup-form" data-panel="signup" hidden>
+        <label>E-mail <input type="email" name="email" autocomplete="email" required></label>
+        <label>Wachtwoord <input type="password" name="password" autocomplete="new-password" minlength="8" required></label>
+        <label>Uitnodigingscode <input type="text" name="invite" autocomplete="off" required></label>
+        <button type="submit">Account aanmaken</button>
+      </form>
+    </section>
+
+    <!-- Password recovery link opened -->
+    <section id="reset-view" hidden>
+      <form id="reset-form">
+        <label>Nieuw wachtwoord <input type="password" name="password" autocomplete="new-password" minlength="8" required></label>
+        <button type="submit">Wachtwoord opslaan</button>
+      </form>
+    </section>
+
+    <!-- Logged in -->
+    <section id="files-view" hidden>
+      <div class="bar">
+        <span id="who"></span>
+        <button type="button" id="logout" class="link">Uitloggen</button>
+      </div>
+      <h2>Bundels</h2>
+      <ul id="files"></ul>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
